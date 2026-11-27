@@ -1,5 +1,7 @@
 # Painel de Vendas — Sabor do Sertão
 
+**Autor:** Ygor Sampaio Esteves
+
 Painel interativo em Streamlit para análise de vendas da rede fictícia de
 lanchonetes **Sabor do Sertão**, com lojas em Recife, Olinda, Caruaru,
 Petrolina e Garanhuns.
@@ -34,11 +36,7 @@ barra lateral.
 
 ## Print do painel funcionando
 
-> Substitua esta linha por um print de tela do seu painel rodando, como
-> pedido no enunciado (`st.screenshot` do navegador ou ferramenta de captura
-> do seu sistema operacional).
-
-![Painel funcionando](print_painel.png)
+![Painel funcionando](Screenshot_2026-11-27_02-58-31.png)
 
 ## Publicação (opcional)
 
