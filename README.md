@@ -36,7 +36,7 @@ barra lateral.
 
 ## Print do painel funcionando
 
-![Painel funcionando](Screenshot_2026-11-27_02-58-31.png)
+![Painel funcionando](Screenshot%20-%20KPIs.png)
 
 ## Publicação (opcional)
 
